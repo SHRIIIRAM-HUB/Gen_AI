@@ -1,0 +1,3 @@
+Hello my name is Amit kumar singh
+And I am your Generative AI Instructor
+we are looking over the functionality of shutil library
