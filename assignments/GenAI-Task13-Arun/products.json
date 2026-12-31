@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Mouse",
+    "category": "Accessories",
+    "price": 799
+  },
+  {
+    "id": 2,
+    "name": "Keyboard",
+    "category": "Accessories",
+    "price": 1499
+  },
+  {
+    "id": 3,
+    "name": "Monitor",
+    "category": "Display",
+    "price": 12999
+  },
+  {
+    "id": 4,
+    "name": "Desk Lamp",
+    "category": "Office",
+    "price": 999
+  }
+]

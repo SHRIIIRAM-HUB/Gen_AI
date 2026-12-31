@@ -7,3 +7,11 @@ __pycache__/
 .ipynb_checkpoints/
 pandas/datasets/*.csv
 *.csv
+# Un-ignore small Task 4 output so it can be pushed
+!assignments/GenAI-Task13-Arun/tmdb_movies.csv
+
+# Ignore SQLite DB and secrets
+assignments/GenAI-Task13-Arun/*.db
+.env
+.env.*
+*.key
